@@ -1,2 +1,7 @@
+<<<<<<< HEAD
+- Revision de código
+- Test mensual
+=======
 - Desarrollo
 - Test unitarios
+>>>>>>> origin/develop
